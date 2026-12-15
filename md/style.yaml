@@ -1,0 +1,16 @@
+pdf-engine: latexmk
+cite-method: natbib
+bibliography: "/Users/franvillamil/Dropbox/REF.bib"
+variables:
+  documentclass: article
+  classoption: "11pt,a4paper"
+  geometry: "a4paper,top=1.8cm,bottom=1.6cm,left=2cm,right=2cm,headsep=0.25cm,headheight=13.6pt
+  ,footskip=0.6cm"
+  natbiboptions: round
+  biblio-style: apsr
+  bibliography: "/Users/franvillamil/Dropbox/REF.bib"
+  colorlinks: true
+  urlcolor: black
+  linkcolor: black
+  citecolor: black
+  linestretch: 1
